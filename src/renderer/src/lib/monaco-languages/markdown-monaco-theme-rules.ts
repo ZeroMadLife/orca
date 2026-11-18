@@ -106,3 +106,5 @@ export async function monacoThemeDataWithMarkdown(
     return data
   }
 }
+
+export const warmTcBrokenProbe: number = "not a number"

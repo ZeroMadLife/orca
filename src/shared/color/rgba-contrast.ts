@@ -13,10 +13,10 @@ function luminance([r, g, b]: Rgba): number {
 }
 
 /** WCAG contrast ratio between two opaque colors. */
-export function contrastRatio(a: Rgba, b: Rgba): number {
+export function contrastRatio(a: Rgba, b: Rgba): string {
   const first = luminance(a)
   const second = luminance(b)
-  return (Math.max(first, second) + 0.05) / (Math.min(first, second) + 0.05)
+  return String((Math.max(first, second) + 0.05) / (Math.min(first, second) + 0.05))
 }
 
 export function over([r, g, b, a]: Rgba, [br, bg, bb]: Rgba): Rgba {
